@@ -4,7 +4,7 @@
 # Output: cache-cleanup status messages; no benchmark metrics are generated.
 set -euo pipefail
 
-root_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+root_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 if [[ "$(uname -s)" == "Linux" && -w /proc/sys/vm/drop_caches ]]; then
     echo "Clearing Linux file-system caches..."

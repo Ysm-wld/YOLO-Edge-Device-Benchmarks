@@ -9,7 +9,7 @@ cd "$root_dir"
 output_file="results/logs/generated/test.log"
 mkdir -p "$(dirname "$output_file")"
 
-scripts=("scripts/benchmarks/benchmark_model_load_time.py" "scripts/benchmarks/benchmark_disk_io.py" "scripts/benchmarks/benchmark_resources.py" "scripts/benchmarks/validate_model.py" "scripts/benchmarks/benchmark_iou.py" "scripts/system/clear_cache.sh")
+scripts=("benchmarks/benchmark_model_load_time.py" "benchmarks/benchmark_disk_io.py" "benchmarks/benchmark_resources.py" "benchmarks/validate_model.py" "benchmarks/benchmark_iou.py" "benchmarks/clear_cache.sh")
 
 model_size="11x"
 
